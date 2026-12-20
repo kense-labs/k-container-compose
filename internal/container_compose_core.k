@@ -1,4 +1,4 @@
-namespace core;
+namespace container_compose_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace container_compose;
 
 import std;
-import .internal.core;
+import .internal.container_compose_core;
 
 struct ComposePlan {
     ok:            bool = false,
@@ -35,7 +35,7 @@ fn resolve_services(n: i64, ports: const i64[:], deps: const i64[:]) -> ComposeP
     }
     var first: i64 = -1;
     for i in 0..n {
-        if deps[i] >= n || deps[i] < -1 || core::has_dep_cycle(deps, n, i) {
+        if deps[i] >= n || deps[i] < -1 || container_compose_core::has_dep_cycle(deps, n, i) {
             return ComposePlan { ok: false, rc: 3, .. };
         }
         if deps[i] == -1 && first < 0 {
