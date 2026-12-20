@@ -1,6 +1,6 @@
 # k-container-compose
 
-K0969 · 多服务编排模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0969 · 多服务编排模型 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 多服务编排依赖规划器，校验主机端口冲突、依赖目标存在性与有向无环拓扑启动序列，发现环路与端口冲突立即拒绝。
 
@@ -11,7 +11,7 @@ K0969 · 多服务编排模型 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import container_compose;`：
 
 ```sh
-k add kense-labs/k-container-compose --version "^0.1.0"
+k add kense-labs/k-container-compose --version "^0.1.1"
 k lock
 k audit
 ```
