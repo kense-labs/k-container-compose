@@ -2,7 +2,7 @@ namespace container_compose_core;
 
 import std;
 
-fn has_dep_cycle(deps: const i64[:], n: i64, start: i64) -> bool {
+inline fn has_dep_cycle(deps: const i64[:], n: i64, start: i64) -> bool {
     var cur = start;
     for _ in 0..n {
         let nxt = deps[cur];

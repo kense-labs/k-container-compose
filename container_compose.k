@@ -10,7 +10,7 @@ struct ComposePlan {
     first_service: i64  = -1,
 }
 
-fn compose_diagnostic(rc: i64) -> const u8[:] {
+inline fn compose_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_service_count"; }
     if rc == 2 { return "host_port_conflict"; }
@@ -19,7 +19,7 @@ fn compose_diagnostic(rc: i64) -> const u8[:] {
 }
 
 // deps[i] = -1 (no dep) or index 0..n-1 that service i depends on
-fn resolve_services(n: i64, ports: const i64[:], deps: const i64[:]) -> ComposePlan {
+inline fn resolve_services(n: i64, ports: const i64[:], deps: const i64[:]) -> ComposePlan {
     if n <= 0 || n > 8 {
         return ComposePlan { ok: false, rc: 1, .. };
     }
